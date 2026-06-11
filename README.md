@@ -2,6 +2,8 @@
 
 **English** | [Français](README.fr.md)
 
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 Research-oriented implementation of the Heston stochastic volatility model for option pricing, implied volatility smile analysis, parameter sensitivity studies, and comparison with the Black–Scholes framework.
 
 ## Overview
@@ -230,3 +232,17 @@ Planned extensions include:
 A credible way to describe the project on GitHub, CV, or LinkedIn is:
 
 > Research-oriented implementation of the Heston stochastic volatility model for derivative pricing, including variance simulation, implied volatility smile analysis, parameter sensitivity studies, and comparison with the Black–Scholes framework.
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] Semi-analytical pricing via the Heston characteristic function (COS / Fourier methods) to benchmark Monte Carlo
+- [ ] Variance reduction: antithetic variates, control variates
+- [ ] Full calibration on live option chains (loss surface, parameter stability analysis)
+- [ ] American options via Longstaff–Schwartz
+- [ ] Greeks under stochastic volatility (pathwise / likelihood ratio)
+
+## License
+
+[MIT](LICENSE)
